@@ -3,7 +3,6 @@ space
 strategy
 tower-defense
 waves
-fan-game
 browser-game
 html5-canvas
 javascript

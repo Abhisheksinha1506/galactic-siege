@@ -38,7 +38,7 @@
     ctx.fillStyle = '#ff7043'; ctx.font = 'bold 24px monospace';
     ctx.fillText('TURRETS', W / 2, H / 2 - 28);
     ctx.fillStyle = '#b0bec5'; ctx.font = '12px monospace';
-    ctx.fillText('Unofficial fan game', W / 2, H / 2 + 4);
+    ctx.fillText('Four lanes. Eight waves. No gaps.', W / 2, H / 2 + 4);
     ctx.fillStyle = '#eceff1'; ctx.font = '12px monospace';
     ['enemies cross the lanes toward your BASE', 'click build zone to place turrets', '1/2/3 or top buttons: laser/cannon/frost', 'click a placed turret is not supported — plan ahead', 'survive 8 waves · ENTER start'].forEach((l, i) => ctx.fillText(l, W / 2, H / 2 + 40 + i * 24));
   }

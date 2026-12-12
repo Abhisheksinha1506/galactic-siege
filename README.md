@@ -4,7 +4,7 @@
 
 Build turrets across four lanes and stop eight waves of invading ships.
 
-> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
+> Inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
 **Play it:** https://four-lane-turrets.vercel.app
 
