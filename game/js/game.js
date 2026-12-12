@@ -34,11 +34,11 @@
     ctx.fillStyle = '#050510'; ctx.fillRect(0, 0, W, H);
     ctx.fillStyle = 'rgba(5,8,20,0.85)'; ctx.fillRect(0, H / 2 - 120, W, 240);
     ctx.fillStyle = '#40c4ff'; ctx.font = 'bold 36px monospace'; ctx.textAlign = 'center';
-    ctx.fillText('GALACTIC', W / 2, H / 2 - 60);
+    ctx.fillText('FOUR LANE', W / 2, H / 2 - 60);
     ctx.fillStyle = '#ff7043'; ctx.font = 'bold 24px monospace';
-    ctx.fillText('SIEGE', W / 2, H / 2 - 28);
+    ctx.fillText('TURRETS', W / 2, H / 2 - 28);
     ctx.fillStyle = '#b0bec5'; ctx.font = '12px monospace';
-    ctx.fillText('GS0.7.756 tribute · wave defense', W / 2, H / 2 + 4);
+    ctx.fillText('Unofficial fan game', W / 2, H / 2 + 4);
     ctx.fillStyle = '#eceff1'; ctx.font = '12px monospace';
     ['enemies cross the lanes toward your BASE', 'click build zone to place turrets', '1/2/3 or top buttons: laser/cannon/frost', 'click a placed turret is not supported — plan ahead', 'survive 8 waves · ENTER start'].forEach((l, i) => ctx.fillText(l, W / 2, H / 2 + 40 + i * 24));
   }
@@ -56,7 +56,7 @@
     if (s.phase === 'title') title();
     else {
       SIM.step(s, inp, dt); RENDER.draw(s, dt);
-      if (s.phase === 'win') overlay('SIEGE REPELLED', `SCORE ${s.score}`, '#66bb6a');
+      if (s.phase === 'win') overlay('INVASION REPELLED', `SCORE ${s.score}`, '#66bb6a');
       if (s.phase === 'lose') overlay('BASE DESTROYED', `WAVE ${s.s ? s.s.wave : 0}`, '#ef5350');
     }
     requestAnimationFrame(frame);

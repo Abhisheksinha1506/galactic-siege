@@ -1,5 +1,9 @@
-tower-defense
+sci-fi
 space
 strategy
+tower-defense
 waves
-sci-fi
+fan-game
+browser-game
+html5-canvas
+javascript

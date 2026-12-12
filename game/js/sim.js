@@ -1,5 +1,4 @@
 'use strict';
-// Galactic Siege tribute — lane defense sim.
 const SIM = (() => {
   const D = DATA, W = D.WORLD;
   const rand = (a, b) => a + Math.random() * (b - a);

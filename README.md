@@ -1,21 +1,12 @@
-# Galactic Siege — Tribute
+# Four Lane Turrets
 
 ![Concept art: Laser, cannon and frost turrets hold four glowing lanes against a tide of invading ships.](docs/concept-art.svg)
 
-## Overview
+Build turrets across four lanes and stop eight waves of invading ships.
 
-Galactic Siege is a Nintendo DS game preserved as a single ROM —
-GS0.7.756.nds, about 4.2 MB — whose filename carries version
-0.7.756, marking it as a prototype-stage build. The space and
-combat implied by the title, plus the word "siege", suggest
-wave-defense or assault gameplay, but the generated archive
-documentation confirms nothing else: no controls, characters,
-items, levels, or win conditions are known.
+> Unofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.
 
-This project is a fan tribute that interprets "siege" as a
-lane-based tower defense: waves of invading ships cross four
-lanes toward your base while you spend kill-earned credits on
-turrets. It is an original invention, not a recreation.
+**Play it:** https://four-lane-turrets.vercel.app
 
 ## Features
 
@@ -81,41 +72,14 @@ the balance question on placement rather than dodging. Bases take
 damage per enemy type (swarm 1, fighter 1, capital 3), so letting
 a capital through hurts three times a drone.
 
-Balance notes from the smoke suite: the opening $120 comfortably
-buys two lasers or one cannon plus a laser, which is enough to
-survive wave one while establishing the kill economy. Wave HP
-scales fifteen percent per wave, so late capitals need focused
-fire — the frost cannon combo handles that. The seven-second
-intermission between waves is the only breathing room for
-repositioning strategy, since placement cannot be undone.
+Wave HP scales fifteen percent per wave, so late capitals need focused fire — the frost cannon combo handles that. The seven-second intermission between waves is the only breathing room for repositioning strategy, since placement cannot be undone.
 
-Known gaps: the original ROM is opaque — tower defense is one of
-two plausible readings (the other being an assault shooter).
-There are no upgrades or refunds; wave compositions are
-randomized rather than fixed; enemies choose lanes at random.
-Future work could add sell/upgrade, hero units, boss waves,
-multiple maps, and the assault mode the title might actually
-have been.
-
-## Background
-
-GS0.7.756 is exactly the kind of artifact the preservation
-scene exists for: a mid-development DS ROM with a evocative
-title and nothing else. "Siege" is the only story it tells —
-and this tribute runs with it.
+There are no upgrades or refunds; wave compositions are randomized rather than fixed; enemies choose lanes at random. Future work could add sell/upgrade, hero units, boss waves, multiple maps, and the assault mode the title might actually have been.
 
 ## Credits
 
-Fan tribute created by the game-factory pipeline. Galactic
-Siege and all related marks remain the property of their
-respective owners. No original assets are distributed.
-
-## Disclaimer
-
-This is an unofficial fan-made tribute for preservation and
-educational purposes. It is not affiliated with the original
-developers or publishers. All trademarks belong to their owners.
+- Code, art and text in this repository: the project author, with AI assistance.
 
 ## License
 
-MIT License — see LICENSE.
+MIT, see [LICENSE](LICENSE). It covers this project's own code, art and text.

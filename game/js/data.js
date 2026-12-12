@@ -1,9 +1,6 @@
 'use strict';
-// Galactic Siege — Fan Tribute.
-// Evidence: single DS ROM GS0.7.756.nds (~4.2MB, version 0.7 —
 // prototype-stage build). Space/combat theme; "siege suggests
 // wave-defense or assault gameplay" per docs. Everything else
-// unknown. Invented tribute: lane siege tower-defense.
 const DATA = (() => {
   const WORLD = { w: 640, h: 400 };
   // lanes enemies walk (left -> right toward base)

@@ -1,9 +1,13 @@
-<!doctype html><html><head><meta charset="utf-8"><title>GS Wiki</title>
-<style>body{font-family:system-ui,sans-serif;max-width:760px;margin:2em auto;padding:0 1em;color:#222}nav a{margin-right:1em}</style></head>
-<body><nav><a href="#overview">overview</a><a href="#build">build</a><a href="#known">known</a><a href="#tribute">tribute</a></nav>
-<div id="content"></div>
-<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
-<script>const PAGES={"overview": "# Overview\n\nGalactic Siege is a Nintendo DS game preserved as a single ROM \u2014\nGS0.7.756.nds, about 4.2 MB \u2014 whose filename carries version\n0.7.756, marking it as a prototype-stage build rather than a\nrelease. The space/combat title and the word \"siege\" suggest\nwave-defense or assault gameplay, but nothing else about the\ngame is documented.\n\nThis tribute interprets \"siege\" as a lane-based tower defense:\ninvading ships cross four lanes toward your base while you build\nturrets with kill-earned credits.\n", "build": "# The Build\n\nGS0.7.756.nds \u2014 a 0.7.x versioned DS ROM. In homebrew and\nprototype naming, a mid-0.x version typically means active\ndevelopment well before gold master. At ~4.2 MB it is a modest\nDS title \u2014 small asset budget, consistent with an early or\nbudget prototype.\n\nNo companion files, patches, source, or documentation survive.\n", "known": "# What's Known\n\nConfirmed: one .nds ROM, version 0.7.756, ~4.2 MB, DS format,\nspace/combat theme implied by title.\n\nUnknown: genre details, controls, characters, items, enemies,\nlevels, scoring, win/loss \u2014 \"gameplay entirely unknown\" per the\ngenerated docs.\n\n\"Siege suggests wave-defense or assault gameplay\" is the only\ngenre clue, and this tribute picks the defense reading.\n", "tribute": "# The Tribute\n\nLane siege tower defense:\n\n- four lanes; enemies spawn left and march right to the BASE\n- turret types: LASER ($50, fast/cheap), CANNON ($90, splash),\n  FROST ($70, slows)\n- credits earned per kill; start with $120\n- select with keys 1/2/3 or the top-right buttons, then click\n  the build zone to place\n- eight escalating waves mixing drones, fighters, capital ships,\n  and swarms; base has 20 HP\n", "index": "# Galactic Siege \u2014 Wiki\n\nFan tribute to the Nintendo DS prototype GS0.7.756.\n\n- [Overview](overview.md)\n- [The Build](build.md)\n- [What's Known](known.md)\n- [The Tribute](tribute.md)\n"};
-const p=location.hash.slice(1)||'overview';
-document.getElementById('content').innerHTML=marked.parse(PAGES[p]||PAGES['overview']);
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Four Lane Turrets Wiki</title>
+<script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<style>body{font-family:Georgia,serif;max-width:860px;margin:2em auto;padding:0 1em;color:#222}nav a{margin-right:1em}.page{display:none}.page.on{display:block}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:4px 8px}</style>
+</head><body><h1>Four Lane Turrets Wiki</h1><nav id="nav"></nav><div id="pages"></div>
+<script>
+const PAGES = [{"file": "about-this-project.md", "title": "About this project", "body": "# About this project\n\nUnofficial, non-commercial fan project inspired by an older game. It is not affiliated with or endorsed by that game's creators or rights holders.\n\n\nEarlier revisions of this repository hold the longer background notes.\n"}];
+PAGES.forEach(function (p, i) {
+  const a = document.createElement('a'); a.href = '#' + p.file; a.textContent = p.title; document.getElementById('nav').appendChild(a);
+  const d = document.createElement('div'); d.className = 'page'; d.id = p.file; d.innerHTML = marked.parse(p.body); document.getElementById('pages').appendChild(d);
+});
+function show() { const id = location.hash.slice(1) || PAGES[0].file; document.querySelectorAll('.page').forEach(function (d) { d.classList.toggle('on', d.id === id); }); }
+window.addEventListener('hashchange', show); show();
 </script></body></html>

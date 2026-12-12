@@ -1,5 +1,4 @@
 'use strict';
-// Galactic Siege tribute — space lane renderer.
 const RENDER = (() => {
   const D = DATA, W = D.WORLD.w, H = D.WORLD.h;
   let ctx;
@@ -90,7 +89,7 @@ const RENDER = (() => {
     const st = s.s;
     ctx.fillStyle = 'rgba(5,8,20,0.9)'; ctx.fillRect(0, 0, W, 40);
     ctx.fillStyle = '#40c4ff'; ctx.font = 'bold 13px monospace'; ctx.textAlign = 'left';
-    ctx.fillText(`GALACTIC SIEGE  WAVE ${st.wave}/${D.WAVES}`, 10, 15);
+    ctx.fillText(`FOUR LANE TURRETS  WAVE ${st.wave}/${D.WAVES}`, 10, 15);
     ctx.fillText(`CREDITS ${st.credits}  KILLS ${st.kills}  SCORE ${st.score}`, 10, 31);
     // turret select buttons
     let bx = W - 10;
