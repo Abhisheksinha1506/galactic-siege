@@ -1,5 +1,7 @@
 # Galactic Siege — Tribute
 
+![Concept art: Laser, cannon and frost turrets hold four glowing lanes against a tide of invading ships.](docs/concept-art.svg)
+
 ## Overview
 
 Galactic Siege is a Nintendo DS game preserved as a single ROM —
